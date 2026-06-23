@@ -1,0 +1,4 @@
+repository "FPS - Trabalho Console/FPS - Trabalho Console@4673384140870@cloud"
+  path "/"
+    br "/main"
+    co "/main"
